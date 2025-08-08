@@ -1,0 +1,653 @@
+fileFormatVersion: 2
+guid: 3a6158b2c0b27604a95b836001472d28
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: popup_atlas2_1
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1108
+        width: 966
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 030a4b10823ecea478331d9eba22b282
+      internalID: 549004248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_2
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1109
+        width: 870
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52bdee8e42cf9c4419cb81c90142d3c1
+      internalID: 573645376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_7
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 1246
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1b85e175a624cf4180f685a886c1fbf
+      internalID: 1504529851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_29
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 815
+        width: 453
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63a5908597063274c8ccda4b8ae15543
+      internalID: 1993020931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_50
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 986
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9bb6daf2d714e4cb0c0f917ac293e6
+      internalID: -1837601718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_53
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 989
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9dff9d0f8b080f48bdc403c9de212b8
+      internalID: 1009855191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_55
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 807
+        width: 116
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d0809d6d7120e542b47f13d475827f1
+      internalID: 1244196875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_56
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 813
+        width: 120
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a87d80f1cc441e41b3164c4a0ef2e51
+      internalID: -741998761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_59
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 940
+        width: 512
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfb30a652d7770b4cb19912392e52cce
+      internalID: -719294245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_62
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 807
+        width: 350
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9beb0e2625093fc448ed2be00b6b2aa6
+      internalID: -642043597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_63
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 820
+        width: 56
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea7b9c633f62daa4c815ad0efcc7e27c
+      internalID: -1690822330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_64
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 817
+        width: 70
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e5c4429178f6244cb956d867ec309f6
+      internalID: 1139921822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_86
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 500
+        width: 452
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c463525aa5a7a37409130b77ecb4f7ce
+      internalID: 1122797832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_88
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 218
+        width: 690
+        height: 534
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94956d808b25b484db19a8ed1d8b9496
+      internalID: -1055167787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_89
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 303
+        width: 573
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5a7f360444b4d4429f46dccb4be3d2b
+      internalID: 167661316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_100
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 463
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051d51d02d3295546aabeed4740eedf8
+      internalID: -659459061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_126
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 11
+        width: 461
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13d3f6202aac2454a82bd7d5d0f3cda7
+      internalID: -719761272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: popup_atlas2_128
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 21
+        width: 458
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8594515e562a0284488a53b5008d363a
+      internalID: 1088304345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      popup_atlas2_0: 125337260
+      popup_atlas2_1: 549004248
+      popup_atlas2_10: 2084599468
+      popup_atlas2_100: -659459061
+      popup_atlas2_101: -909452706
+      popup_atlas2_102: -960388258
+      popup_atlas2_103: -104191387
+      popup_atlas2_104: -1745734796
+      popup_atlas2_105: -1296667514
+      popup_atlas2_106: -205495861
+      popup_atlas2_107: -1542499363
+      popup_atlas2_108: -1595683103
+      popup_atlas2_109: -1936972999
+      popup_atlas2_11: -375700049
+      popup_atlas2_110: -86782202
+      popup_atlas2_111: 1523885487
+      popup_atlas2_112: 2008191093
+      popup_atlas2_113: 223507274
+      popup_atlas2_114: -479702898
+      popup_atlas2_115: -1167894678
+      popup_atlas2_116: 78787670
+      popup_atlas2_117: 1288228795
+      popup_atlas2_118: 1620644966
+      popup_atlas2_119: 1039235135
+      popup_atlas2_12: -216808090
+      popup_atlas2_120: -599771254
+      popup_atlas2_121: 1130023083
+      popup_atlas2_122: 1721896873
+      popup_atlas2_123: 1042300035
+      popup_atlas2_124: -1754370803
+      popup_atlas2_125: 495772368
+      popup_atlas2_126: -719761272
+      popup_atlas2_127: 712234418
+      popup_atlas2_128: 1088304345
+      popup_atlas2_129: -1434397301
+      popup_atlas2_13: 1533805615
+      popup_atlas2_130: 1936623553
+      popup_atlas2_131: -1705358133
+      popup_atlas2_132: -1102023680
+      popup_atlas2_133: 82947507
+      popup_atlas2_134: -1664140080
+      popup_atlas2_14: 1334825241
+      popup_atlas2_15: 1905543268
+      popup_atlas2_16: 2115874219
+      popup_atlas2_17: -640700430
+      popup_atlas2_18: 1959821135
+      popup_atlas2_19: -1311709187
+      popup_atlas2_2: 573645376
+      popup_atlas2_20: 1732531786
+      popup_atlas2_21: -2006001840
+      popup_atlas2_22: 490569119
+      popup_atlas2_23: -1836089504
+      popup_atlas2_24: 465686089
+      popup_atlas2_25: -807849879
+      popup_atlas2_26: -7575009
+      popup_atlas2_27: 186591988
+      popup_atlas2_28: -158060337
+      popup_atlas2_29: 1993020931
+      popup_atlas2_3: -1962373554
+      popup_atlas2_30: 996215095
+      popup_atlas2_31: 592684035
+      popup_atlas2_32: 525348000
+      popup_atlas2_33: -792823695
+      popup_atlas2_34: 613012932
+      popup_atlas2_35: -1978119293
+      popup_atlas2_36: 537517424
+      popup_atlas2_37: 1180961199
+      popup_atlas2_38: 902212964
+      popup_atlas2_39: -1941029058
+      popup_atlas2_4: -1015798698
+      popup_atlas2_40: 726648847
+      popup_atlas2_41: 1669717019
+      popup_atlas2_42: -1359597795
+      popup_atlas2_43: -332554940
+      popup_atlas2_44: -1524370807
+      popup_atlas2_45: 1180536824
+      popup_atlas2_46: 1611605379
+      popup_atlas2_47: 38513989
+      popup_atlas2_48: 537314185
+      popup_atlas2_49: -368958372
+      popup_atlas2_5: -309001545
+      popup_atlas2_50: -1837601718
+      popup_atlas2_51: 1423725993
+      popup_atlas2_52: -1425056518
+      popup_atlas2_53: 1009855191
+      popup_atlas2_54: -459694741
+      popup_atlas2_55: 1244196875
+      popup_atlas2_56: -741998761
+      popup_atlas2_57: -1713845165
+      popup_atlas2_58: -1876717956
+      popup_atlas2_59: -719294245
+      popup_atlas2_6: -1783317519
+      popup_atlas2_60: -276001654
+      popup_atlas2_61: -1121007993
+      popup_atlas2_62: -642043597
+      popup_atlas2_63: -1690822330
+      popup_atlas2_64: 1139921822
+      popup_atlas2_65: 559304354
+      popup_atlas2_66: 771134269
+      popup_atlas2_67: -1416511530
+      popup_atlas2_68: -1480478136
+      popup_atlas2_69: -178960414
+      popup_atlas2_7: 1504529851
+      popup_atlas2_70: -690857072
+      popup_atlas2_71: -338802618
+      popup_atlas2_72: -101688129
+      popup_atlas2_73: 2146434740
+      popup_atlas2_74: 831390140
+      popup_atlas2_75: 2031948824
+      popup_atlas2_76: -1148500239
+      popup_atlas2_77: -332199898
+      popup_atlas2_78: 1105614459
+      popup_atlas2_79: 727078183
+      popup_atlas2_8: 1843198643
+      popup_atlas2_80: 1652985184
+      popup_atlas2_81: 1520079487
+      popup_atlas2_82: -1025443786
+      popup_atlas2_83: 1617397046
+      popup_atlas2_84: 694656084
+      popup_atlas2_85: 498330330
+      popup_atlas2_86: 1122797832
+      popup_atlas2_87: -1016609740
+      popup_atlas2_88: -1055167787
+      popup_atlas2_89: 167661316
+      popup_atlas2_9: 285894631
+      popup_atlas2_90: -1722870250
+      popup_atlas2_91: 1232702770
+      popup_atlas2_92: 14028168
+      popup_atlas2_93: 1977116152
+      popup_atlas2_94: -231368437
+      popup_atlas2_95: 1732426954
+      popup_atlas2_96: 1503995309
+      popup_atlas2_97: 691687362
+      popup_atlas2_98: -1758840066
+      popup_atlas2_99: 1836486373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
